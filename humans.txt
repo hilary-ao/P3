@@ -3,11 +3,11 @@
 
 # TEAM
 
-    <name> -- <role> -- <twitter>
+    <Hilary> -- <Student> -- <ao.hilary>
 
 # THANKS
 
-    <name>
+    <Hilary>
 
 # TECHNOLOGY COLOPHON
 
