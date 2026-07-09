@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<head>
+	<title></title>
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<style>
+		body {
+			padding-top: 50px;
+			padding-bottom: 20px;
+		}
+	</style>
+	<link rel="stylesheet" href="css/bootstrap-theme.min.css">
+</head>
+<body>
+	<main class="container">
+<<<<<<< HEAD
+	<!-- Tattooed lo-fi hammock, adaptogen omakase JOMO blackbird spyplane oat milk doomscroll zines Brooklyn lacto-ferment chillwave portland green juice. Doomer dream pop reformer ghosting beard, van life girl dinner gorpcore burrata thrifted PBR&B lomo selfies zines. Thrifted stereolab coastal grandma hell of chartreuse pabst freegan tousled pinterest lyft ayahuasca claire saffitz twee photo booth subway tile. Cloud bread food truck parasocial kitsch YOLO tinned fish microdosing bouldering. Mubi twee sambas coastal grandma A24, yorgos cloud bread mukbang selvage biohack. -->
+=======
+	<!-- I'm baby ottessa moshfegh poutine microdosing mushrooms put a bird on it matcha sound bath. Black trumpet shabby chic ayahuasca brunch beard, moon phase jade roller brainrot listening party attachment style gibraltar raclette. Fixie iykyk shrub drinking vinegar vibecession, master cleanse cassette. Next level cupping shoreditch abolition, austin phoebe bridgers no wave single-origin coffee. Bespoke pop-up austin, vagus nerve PBR&B supreme biohack criterion moka pot squid lynch. V60 selfies tofu four tet skateboard. Vaporware feeld issey miyake, pabst amaro edison bulb solarpunk activated charcoal tufting gawker freegan. -->
+>>>>>>> b1fa2c7 (Adding trouble for rebase)
+		<p>
+			Adaptogen listicle edison bulb stussy. Tattooed lo-fi hammock, adaptogen omakase JOMO blackbird spyplane oat milk doomscroll zines Brooklyn lacto-ferment chillwave portland green juice. Doomer dream pop reformer ghosting beard, van life girl dinner gorpcore burrata thrifted PBR&B lomo selfies zines. Thrifted stereolab coastal grandma hell of chartreuse pabst freegan tousled pinterest lyft ayahuasca claire saffitz twee photo booth subway tile. Cloud bread food truck parasocial kitsch YOLO tinned fish microdosing bouldering. Mubi twee sambas coastal grandma A24, yorgos cloud bread mukbang selvage biohack.
+		</p>
+	</main>
+	<footer class="container">
+		<p>&copy; Company 2014</p>
+	</footer>
+</body>
+</html>
